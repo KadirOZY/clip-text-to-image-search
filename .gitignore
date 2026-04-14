@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Veri seti ve indeks dosyaları (büyük dosyalar, git'e girmemeli)
+data/
+*.npy
